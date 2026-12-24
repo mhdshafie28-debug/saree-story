@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saree Story | Gifts from Old Sarees</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="#home" class="logo">✿ Saree Story</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#products">Products</a>
+      <a href="#cart">Cart (<span id="cart-count">0</span>)</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <section id="home" class="hero">
+    <h1>Shop Handmade, Keep a Story Alive</h1>
+    <p>Gifts stitched from donated sarees. Every purchase supports work for elderly women.</p>
+    <a href="#products" class="button">Shop Now</a>
+  </section>
+
+  <!-- ABOUT US -->
+  <section id="about">
+    <h2>About Us &amp; Social Impact</h2>
+    <p><strong>Saree Story</strong> turns unused sarees into book covers, gift boxes, pouches and tote bags.
+       Each item carries a tag sharing a memory from the saree's donor, with their permission.</p>
+    <div class="cards">
+      <div class="card info"><h3>Who We Serve</h3><p>Students, gift buyers and eco-conscious shoppers who want useful items with meaning.</p></div>
+      <div class="card info"><h3>Our Social Business Concept</h3><p>We reuse old sarees and give elderly women <strong>paid stitching work</strong>.</p></div>
+      <div class="card info"><h3>Our Social Impact</h3><p>Less fabric is wasted, older women earn an income and family memories are kept.</p></div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS (filled in by script.js) -->
+  <section id="products">
+    <h2>Our Products</h2>
+    <div id="product-list" class="cards"></div>
+  </section>
+
+  <!-- CART -->
+  <section id="cart">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <p class="total">Total: Rs. <span id="cart-total">0</span></p>
+
+    <!-- CHECKOUT FORM -->
+    <h3>Checkout</h3>
+    <form id="order-form" novalidate>
+      <label for="name">Full name</label>
+      <input type="text" id="name">
+      <small id="name-error"></small>
+
+      <label for="email">Email</label>
+      <input type="email" id="email">
+      <small id="email-error"></small>
+
+      <label for="phone">Phone (10 digits)</label>
+      <input type="tel" id="phone">
+      <small id="phone-error"></small>
+
+      <label for="address">Delivery address</label>
+      <textarea id="address" rows="3"></textarea>
+      <small id="address-error"></small>
+
+      <button type="submit">Place order</button>
+      <p id="order-message" class="message"></p>
+    </form>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p class="contact-info">Email: hello@sareestory.example<br>Location: Colombo, Sri Lanka</p>
+    <form id="contact-form" novalidate>
+      <label for="c-name">Your name</label>
+      <input type="text" id="c-name">
+      <small id="c-name-error"></small>
+
+      <label for="c-email">Your email</label>
+      <input type="email" id="c-email">
+      <small id="c-email-error"></small>
+
+      <label for="c-message">Message</label>
+      <textarea id="c-message" rows="4"></textarea>
+      <small id="c-message-error"></small>
+
+      <button type="submit">Send message</button>
+      <p id="contact-message" class="message"></p>
+    </form>
+  </section>
+
+  <footer>Saree Story · A student project<br><small>Product photos are sample images from other makers, including Doli and Sundarban.</small></footer>
+
+  <div id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
